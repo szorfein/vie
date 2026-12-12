@@ -6,14 +6,16 @@ end
 
 -- Remove whitespace on save
 autocmd('BufWritePre', {
-    pattern = '',
-    command = ':%s/\\s\\+$//e',
+    pattern = '*',
+    command = [[:%s/\s\+$//e]],
 })
 
 -- Don't auto commenting new lines
 autocmd('BufEnter', {
-    pattern = '',
-    command = 'set fo-=c fo-=r fo-=o',
+    pattern = '*',
+    callback = function()
+        vim.opt_local.formatoptions:remove("cro")
+end
 })
 
 -- Create directory when not exist on save
