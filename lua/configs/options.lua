@@ -1,4 +1,5 @@
-local opt = vim.opt
+-- :h lua-vim-options
+local opt = vim.o
 
 -- Disable provider
 vim.g.loaded_python3_provider = 0

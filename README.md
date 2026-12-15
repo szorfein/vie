@@ -32,6 +32,7 @@ An aesthetic modular <b>Neovim</b> configuration focused on being <b>intuitive</
 - Git integration with [Gitsigns](https://github.com/lewis6991/gitsigns.nvim)
 - Statusline, Winbar, Bufferline and Statuscolumn with [Heirline](https://github.com/rebelot/heirline.nvim)
 - Beautiful Markdown with [render-markdown](https://github.com/MeanderingProgrammer/render-markdown.nvim)
+- Nice icons colors [devicons-auto-colors](https://github.com/rachartier/tiny-devicons-auto-colors.nvim)
 
 ### Intuitive
 

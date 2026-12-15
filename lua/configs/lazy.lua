@@ -70,6 +70,7 @@ require('lazy').setup({
         rtp = {
             disabled_plugins = list_merge({
                 '2html_plugin',
+                'autoread',
                 --'fzf', used in vim-zettel
                 'tohtml',
                 'getscript',
