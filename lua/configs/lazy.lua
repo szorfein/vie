@@ -69,13 +69,17 @@ require('lazy').setup({
         },
         rtp = {
             disabled_plugins = list_merge({
+                'dir',
                 '2html_plugin',
+                'autoread',
+                'editorconfig', -- freeze?
                 --'fzf', used in vim-zettel
                 'tohtml',
                 'getscript',
                 'getscriptPlugin',
                 'gzip',
                 'logipat',
+                'man',
                 'net',
                 'netrw',
                 'netrwPlugin',
@@ -86,6 +90,7 @@ require('lazy').setup({
                 'tar',
                 'tarPlugin',
                 'rrhelper',
+                'shada',
                 'spellfile_plugin',
                 'vimball',
                 'vimballPlugin',
@@ -93,6 +98,7 @@ require('lazy').setup({
                 'zipPlugin',
                 'tutor',
                 'rplugin',
+                'spellfire',
                 'syntax',
                 'synmenu',
                 'optwin',

@@ -1,5 +1,12 @@
 # Changelog
 
+## 0.57.0 - Dec. 2026
+
+- Disable some rtp at boot
+- Add tiny-devicons-auto-colors.nvim
+- Replace minipair by https://github.com/m4xshen/autoclose.nvim
+- Add https://github.com/2KAbhishek/markit.nvim
+
 ## 0.53.0 - Nov. 2026
 
 - Load Snacks before plugins

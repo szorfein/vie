@@ -32,6 +32,7 @@ An aesthetic modular <b>Neovim</b> configuration focused on being <b>intuitive</
 - Git integration with [Gitsigns](https://github.com/lewis6991/gitsigns.nvim)
 - Statusline, Winbar, Bufferline and Statuscolumn with [Heirline](https://github.com/rebelot/heirline.nvim)
 - Beautiful Markdown with [render-markdown](https://github.com/MeanderingProgrammer/render-markdown.nvim)
+- Icons with [devicons](https://github.com/nvim-tree/nvim-web-devicons) and [devicons-auto-colors](https://github.com/rachartier/tiny-devicons-auto-colors.nvim)
 
 ### Intuitive
 
@@ -41,6 +42,7 @@ An aesthetic modular <b>Neovim</b> configuration focused on being <b>intuitive</
 - Manage Vim buffers like Emacs `<Ctrl-x><b>`, `<Ctrl-x><Ctrl-f>`, `<Ctrl-x>k`
 - On save, create any missing directories if you forgot to do so yourself `:e h/e/l/l/o/world`.
 - Take simple notes with [vim-zettel](https://github.com/michal-h21/vim-zettel) using `<Ctrl-c>`
+- Boosted VI marks with [markit](https://github.com/2KAbhishek/markit.nvim)
 
 ## 🧰 Installation
 
